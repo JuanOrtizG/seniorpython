@@ -1,0 +1,20 @@
+# Nivel 4 (Advanced): El Estándar Oculto 'requirements.txt' de Producción
+# OJO: Este debe ser obligatariamente un archivo textual ciego, NO es un script `py`.
+
+# -----------------
+# RETO INDUSTRIAL: En la empresa jamás andamos gritando de boca en boca: "Oigan, recuerden hacer los 80 pip install de Numpy, pandas, django... etc para mi código". 
+# Es insufrible y lento. El Arquitecto crea un único documento de texto de dictadura 'requirements.txt', lista ciego cada librería externa milimétrica que usó en su PC Local, e invoca CONGULAR las versiones ciegamente para que al resto de su equipo nunca les falle a futuro ni crashee en otro OS System si lo ejecutan 1 año después.
+
+requests==2.31.0
+numpy>=1.24.0      # '>=' significa que le permites al desarrollador que clone tu proyecto descargar una mas moderna que la tuya si le da la gana valientemente.
+pandas==2.1.1
+Flask==3.0.0
+# psycopg2==2.9.9    # (Comentado ciegamente, No correrá este base datos)
+
+# ¿Cómo demonios instala o "COME" el Desarrollador Indú tu archivo texto masivo de 500 lineas de golpe?
+# Desde la Terminal Bash él hace: ->>>    pip install -r requirements.txt
+# ¡El Servidor instalará mágicamente línea por línea ciegamente todo!
+
+# ¿Cómo se creó el archivo en primer lugar? No a mano! Yo como programador Sr hago: 
+# ->>>  pip freeze > requirements.txt
+# Y Python escupe un listado perfecto de absolutamente toda la basura alienígena que habitaba conectada a mi PC para recrearla en los Clones ciegamente sin pensar.
