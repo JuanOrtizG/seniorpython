@@ -13,3 +13,5 @@ print("Variable 'nombre_usuario':", nombre_usuario, "| Tipo:", type(nombre_usuar
 print("Variable 'edad_actual':", edad_actual, "| Tipo:", type(edad_actual))
 print("Variable 'estatura_metros':", estatura_metros, "| Tipo:", type(estatura_metros))
 print("Variable 'es_estudiante':", es_estudiante, "| Tipo:", type(es_estudiante))
+
+
